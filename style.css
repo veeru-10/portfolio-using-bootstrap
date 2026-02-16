@@ -1,0 +1,14 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+.navbar, .footer-part{
+  background-color: rgba(0, 0, 0, 0.647);
+}
+.project-container{
+  width: 400px;
+  margin: 0 auto;
+}
+.bg-removal{
+  background: linear-gradient(purple, rgb(255, 27, 171));
+}
+.multi-modal{
+  background: linear-gradient(rgb(118, 123, 20), rgb(40, 67, 6));
+}
